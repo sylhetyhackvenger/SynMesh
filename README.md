@@ -1,5 +1,8 @@
 # 🚀 SynMesh - Advanced Command & Control Framework
 
+<p align="center">
+  <img src="assets/1.png" alt="Banner 1" width="100%">
+</p>
 
 # 📋 Overview
 
@@ -31,6 +34,10 @@ SynMesh is a professional-grade, military-style Command & Control (C2) framework
 · Graceful Error Handling: Comprehensive exception management
 · Automatic Recovery: Self-healing from common failures
 · Detailed Logging: Track all operations and sessions
+
+<p align="center">
+  <img src="assets/2.png" alt="Banner 2" width="100%">
+</p>
 
 # 📦 Installation
 
