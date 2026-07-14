@@ -61,7 +61,7 @@ Quick Start
 
 ```bash
 # Clone or download the script
-python3 synmesh.py
+python3 syn.py
 ```
 
 🚀 Capabilities Dashboard
