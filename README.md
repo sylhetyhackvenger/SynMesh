@@ -14,7 +14,7 @@ SynMesh is a professional-grade, military-style Command & Control (C2) framework
 
 · Multi-Handler Support: HoaxShell HTTP/S reverse shell handler & Reverse TCP handler
 · Payload Generation: Dynamic payload generation with obfuscation and encoding
-· Session Management: Track, interact with, and manage multiple shell sessions
+· Session Management: Track, interact with and manage multiple shell sessions
 · Sibling Server Connectivity: Connect multiple SynMesh instances for distributed operations
 · Fileless Execution: Inject and execute scripts without writing to disk
 · HTTP File Smuggler: Transfer files through HTTP with automatic ticket generation
